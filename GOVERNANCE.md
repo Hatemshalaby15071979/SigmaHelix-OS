@@ -1,7 +1,7 @@
 # GOVERNANCE.md — Operating Policy & Repo Map for SigmaHelix-OS
 
-> Companion to `CONSTITUTION.md` (this repository's non-negotiable invariants, which
-> this file does not restate) and `AGENTS.md` (the agent charter and command map).
+> Companion to `CONSTITUTION.md` (the shared engineering philosophy and clean-code policy,
+> which this file does not restate) and `AGENTS.md` (the agent charter and command map).
 > Read all three before acting. This file may be updated by any agent **as a logged
 > governance change** to keep the policy truthful; `CONSTITUTION.md` is owner-only.
 
@@ -62,23 +62,23 @@ locally and remotely.**
 - Delete outright only regenerable artifacts: caches, build output, coverage files.
 - Record every move in the `AGENTS.md` ledger with date and time.
 
-## 5. Note on CONSTITUTION.md — an unresolved divergence, recorded not hidden
+## 5. CONSTITUTION.md — shared canonical; project invariants preserved
 
-In five repositories in this portfolio (Assay, createlee, Helix-Solutions, Helix-Matrix
-and Helix-Codex) `CONSTITUTION.md` is the owner's shared engineering philosophy and
-clean-code policy, byte-identical everywhere, and amended only by the owner in every
-repo at once.
+On 2026-12-09 the owner explicitly authorised replacing noncanonical constitutions across
+the portfolio. `CONSTITUTION.md` is now byte-identical to the shared canonical engineering
+philosophy and clean-code policy; it is owner-only and amended only by the owner in every
+repo at once. The original SigmaHelix *"non-negotiable invariants"* were **not erased**;
+they are preserved verbatim at `docs/archive/CONSTITUTION-pre-canonical-2026-12-09.md`
+for review. References that previously called `CONSTITUTION.md` the invariant source point
+to the active shared constitution; project-specific invariants not restated there require
+owner-approved merge if needed. A recorded SHA-256 baseline concerns `GLOSSARY.md`, not
+this replacement. Earlier ledger entries recording the unresolved divergence are historical
+append-only records; this entry resolves it for current operation.
 
-**In this repository it is not that text.** `CONSTITUTION.md` here is *"SigmaHelix
-non-negotiable invariants"* — the load-bearing walls that keep the project local-first,
-auditable and safe. It is referenced from `AGENTS.md`, from inside itself, from
-`src/sigmahelix/skills/personal/hatem-specific.md`, from `docs/governance/` and from a
-recorded SHA-256 baseline, so it is load-bearing and must not be moved or rewritten.
-
-This landing therefore **did not touch it**. Reconciling the two — keeping the invariants
-under a name that says so and adopting the shared constitution text, or deliberately
-carrying a repo-specific constitution — is the owner's decision. Recorded here so the
-next agent does not silently "fix" either half.
+No separate project-specific `CONSTITUTION` is silently retained at root. Because active
+rules changed, run `sigmahelix skills verify`, migration checks only if relevant, `git
+diff --check`, `python3 .github/scripts/check_root_docs.py`, and `./scripts/ci.sh` or at
+least the available checks; report any check not run. Do not rewrite history.
 
 ## 6. Engineering philosophy & clean-code policy (operational summary)
 

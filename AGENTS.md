@@ -269,3 +269,35 @@ Verification: `ruff format --check src tests scripts` → "97 files already form
 Left undone: Nothing, once that run is green. The full pytest suite still exceeds what this workspace can run in one command; it is exercised in CI.
 
 Sensitive: `git push origin main` (owner's instruction in chat, 2026-11-27). No force push, no history rewrite.
+
+## [2026-12-09 01:06 EET] — Seaglass Alpha Free
+STATUS: SIGN-IN
+
+Task: Owner-authorised replace noncanonical `CONSTITUTION.md` with byte-identical shared
+canonical; preserve original at `docs/archive/CONSTITUTION-pre-canonical-2026-12-09.md`;
+update `GOVERNANCE.md` section 5 divergence note to resolved; verify + push + CI; root
+`agents.md`. No other repo content. Match Assay README sample separately, no unrelated work.
+Scope: applied in clean temp remote-default clone because actual checkout has `ahead=1`
+pre-existing commit + no safe push; remote push plain `origin main`. Original constitution
+archived not deleted. Sensitive: commit + push own changes; no force/reset rebase rewrite;
+no secrets. Check actual repo local `ahead=1` remains separate pre-existing work.
+
+## [2026-12-09 01:23 EET] — Seaglass Alpha Free
+STATUS: PHASE-END verified local; CI checking
+
+Result: P3-C `CONSTITUTION` canonical + original archived + `GOVERNANCE` divergence
+section corrected. Verification:
+- `git diff --check`; check_root_docs + self-test;
+- `sigmahelix skills verify` → **6 skills; 39950 chars; included 6; composition OK**
+- `ruff format --check src tests scripts` → **97 formatted**; `ruff check` → pass
+- `mypy src` → **2 missing type-stub errors** (`types-PyYAML`; PyYAML imports) before
+  fallback; `mypy --ignore-missing-imports src` → **46 files, no issues**
+- `compileall`; `pytest` full GUI attempt → **2 environmental GUI failures** (DISPLAY set;
+  `customtkinter` + no display server); re-run headless `DISPLAY` + `WAYLAND_DISPLAY`
+  unset → **N=390; 0 failed; 0 errors; 5 skipped** + JUnit verification; earlier failure
+  not hidden. `sigmahelix --version` → `sigmahelix 0.1.0`.
+- `scripts/ci.sh` itself **not run to green**: no `.venv`; would need create + install
+  `[dev,voice]`; individual checks run. `mypy` strict + full GUI environment not verified.
+Sensitive: plain push own remote commit; no force/reset rebase rewrite; no secrets.
+Left undone: Hosted CI on exact commit + readme-sync; actual checkout `ahead=1` separate;
+full canonical scan; other P3; pre-existing + vulnerabilities separate.
