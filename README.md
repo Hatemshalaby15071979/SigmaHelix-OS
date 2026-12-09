@@ -4,6 +4,21 @@
 
 # SigmaHelix-OS
 
+
+<!-- badges:start -->
+
+[![CI](https://github.com/Hatemshalaby15071979/SigmaHelix-OS/actions/workflows/Secret%20Scan/badge.svg)](https://github.com/Hatemshalaby15071979/SigmaHelix-OS/actions)
+![licence](https://img.shields.io/badge/licence-MIT-blue)
+[![last commit](https://img.shields.io/github/last-commit/Hatemshalaby15071979/SigmaHelix-OS)](https://github.com/Hatemshalaby15071979/SigmaHelix-OS/commits/main)
+![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-12-08))
+
+*Measured 2026-12-10 — CI **success**; head `92d56ee` (2026-12-08); Python.*
+
+<!-- No static test or coverage count is shown here: a frozen
+     number decays silently. Run the suite for a current figure;
+     the CI badge above is the live status. -->
+<!-- badges:end -->
+
 A local-first personal operating system that runs on your own machine.
 
 ![Status](https://img.shields.io/badge/status-1.0.0%20released-brightgreen)
