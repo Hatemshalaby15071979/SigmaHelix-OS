@@ -54,10 +54,10 @@ This repository is the control centre, not one project among many.
   projects, understands what each one is for, and acts on them (reads code, runs
   tests, proposes changes) on his behalf, while keeping an append-only,
   hash-proven record of everything that happened so nothing is invisible.
-- **Why the other projects are here** — `cloned_repos/` holds the founder's other
-  projects. SigmaHelix scans them on every run, scores their health, and Tommy
-  reads, assesses and builds inside them — with everything he did recorded so the
-  founder can always see and verify it.
+- **Why the other projects are here** — SigmaHelix works on a folder of your own
+  local projects: point it at any directory of checkouts and it scans them on
+  every run, scores their health, and Tommy reads, assesses and builds inside
+  them — with everything he did recorded so you can always see and verify it.
 
 ## What it does
 
@@ -65,10 +65,10 @@ This repository is the control centre, not one project among many.
 |---|---|
 | Tasks | A task is a question seeking an answer: it carries sub-questions with evidence and is only "done" once every question is answered. Tommy drafts the questions, you approve. |
 | Notes | Create, edit, pin, delete, full-text search |
-| Projects | Auto-discovers the `cloned_repos` folder, scans it on every run, scores each project's health, and gives every project a **▶ Run** link (starts its app or server in a terminal) |
+| Projects | Auto-discovers your projects folder (the directory you configure), scans it on every run, scores each project's health, and gives every project a **▶ Run** link (starts its app or server in a terminal) |
 | Calendar | Month view built from task occurrences and due dates |
 | Launchers | Named command profiles per project with a whitelisted environment and no shell |
-| Assistant | **Tommy** — local-first (Ollama), optional cloud providers, always shows its thinking and token usage. He is a real agent with tools: he visits URLs, reads and edits files in `cloned_repos`, assesses projects for production readiness, builds runnable projects, and writes real PDFs. In Cloud mode he is a coding agent: audits a repo, runs its tests, reads the real failures, edits the code, runs the tests again, and reports what changed and what still fails. Every turn is recorded in a hash-proven ledger; the **Mind** tab shows what he did and what he recommends changing about himself — nothing is applied without your approval. |
+| Assistant | **Tommy** — local-first (Ollama), optional cloud providers, always shows its thinking and token usage. He is a real agent with tools: he visits URLs, reads and edits files in your projects folder, assesses projects for production readiness, builds runnable projects, and writes real PDFs. In Cloud mode he is a coding agent: audits a repo, runs its tests, reads the real failures, edits the code, runs the tests again, and reports what changed and what still fails. Every turn is recorded in a hash-proven ledger; the **Mind** tab shows what he did and what he recommends changing about himself — nothing is applied without your approval. |
 | Skills & plugins | Tommy auto-loads a fixed skill set into every model call (frontend, UI design, DevOps, prompt engineering, and your personal notes), so they apply to any model, local or cloud. He is one persona with every capability on — Settings → Plugins lets you trim one off for a specific task, with **Reset to full Tommy**. |
 | Reminders | Persisted scheduler, notification inbox, alarms (snooze, dismiss, reschedule) |
 | Audit | Append-only SHA-256 hash chain over every mutation, with verification |
