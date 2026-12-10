@@ -29,7 +29,7 @@ A local-first personal operating system that runs on your own machine.
      the CI badge above is the live status. -->
 <!-- badges:end -->
 
-## One-line identity
+## What this is and why it's here
 
 SigmaHelix is a local-first personal operating system: tasks, notes, projects,
 calendar, launchers, and an assistant that runs on your own machine — and it is
